@@ -6,7 +6,7 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build (Release)",
-            "program": "${workspaceFolder}/PDFPasswordRemover/bin/Release/net10.0-windows/PDFPasswordRemover.exe",
+            "program": "${workspaceFolder}/PDFPasswordRemover/bin/Release/net10.0-windows/win-x64/PDFPasswordRemover.exe",
             "cwd": "${workspaceFolder}/PDFPasswordRemover",
             "console": "internalConsole"
         },

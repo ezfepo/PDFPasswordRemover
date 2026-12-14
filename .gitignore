@@ -2,6 +2,9 @@
 [Bb]in/
 [Oo]bj/
 
+# Release output (dotnet publish -c Release)
+artifacts/
+
 # Visual Studio cache/options
 .vs/
 

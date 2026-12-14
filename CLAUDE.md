@@ -9,6 +9,10 @@ dotnet build
 dotnet run --project PDFPasswordRemover
 ```
 
+`dotnet publish` (Release by default) writes a framework-dependent `win-x64` build to `artifacts/release/`, so Release build output is under `bin/Release/net10.0-windows/win-x64/`. `RuntimeIdentifiers` in the `.csproj` is needed for CI's `build -c Release --no-restore`.
+
+`.vscode/settings.json` makes VS Code run tasks through `cmd.exe`: Git Bash strips the backslashes from unquoted Windows paths and breaks publish (MSB1009).
+
 Windows only (WinForms). Requires the .NET 10 SDK.
 
 ## Project structure
