@@ -1,0 +1,6 @@
+{
+    // Tasks must not run through Git Bash: it strips the backslashes from unquoted Windows paths.
+    "terminal.integrated.automationProfile.windows": {
+        "path": "C:\\Windows\\System32\\cmd.exe"
+    }
+}

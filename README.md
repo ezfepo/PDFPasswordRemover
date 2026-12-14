@@ -14,6 +14,16 @@ dotnet build
 dotnet run --project PDFPasswordRemover
 ```
 
+## Publish a release
+
+```sh
+dotnet publish
+```
+
+The output goes to `artifacts/release/` (gitignored). It's a framework-dependent `win-x64` build, so the machine that runs it needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).
+
+> If you have a local `PDFPasswordRemover/.env` (see below), it's copied to the output too. Delete it from `artifacts/release/` before sharing the folder.
+
 ## Local password prefill (optional)
 
 To prefill the password field for your own local testing without committing a password, create a `PDFPasswordRemover/.env` file (gitignored) based on `.env.example`:
