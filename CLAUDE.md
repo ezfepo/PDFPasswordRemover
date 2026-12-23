@@ -13,7 +13,7 @@ dotnet run --project PDFPasswordRemover
 
 `.vscode/settings.json` makes VS Code run tasks through `cmd.exe`: Git Bash strips the backslashes from unquoted Windows paths and breaks publish (MSB1009).
 
-Windows only (WinForms). Requires the .NET 10 SDK.
+Windows only (WinForms). Requires the .NET 10 SDK. `global.json` pins builds to the latest installed 10.0 SDK; without it, GitHub's dependency submission uses a newer major SDK, which reports older 10.0 runtime packs and raises Dependabot alerts.
 
 ## Project structure
 
